@@ -1,0 +1,28 @@
+{% extends "base.html" %}
+
+{% block title %}Home - My App{% endblock %}
+
+{% block content %}
+<div class="hero">
+    <h1>Welcome to My App</h1>
+</div>
+
+<div class="carousel">
+    {% for card in cards %}
+
+    <div class="card">
+        <img src="{{ url_for('static', filename='images/' + card + '.jpg') }}" alt="Sample Image" class="card-retro">
+        <div class="card-content">
+            <h2 class="card-title">{{ card }} Card</h2>
+            <p class="card-text">This is a sample card.</p>
+        </div>
+    </div>
+    {% endfor %}
+
+
+
+</div>
+
+
+
+{% endblock %}
